@@ -1,0 +1,75 @@
+@import "tailwindcss";
+
+@theme {
+  /* ===== Aime Candle Shop — Brand Palette ===== */
+  --color-cream: #f7f3d5;
+  --color-peach: #ffdabf;
+  --color-coral: #fa9b9b;
+  --color-rose: #e88087;
+  --color-plum: #635063;
+
+  /* ===== Extended neutrals ===== */
+  --color-cream-dark: #ede9c0;
+  --color-plum-light: #7d6a7d;
+  --color-plum-dark: #4a3a4a;
+
+  /* ===== Font families ===== */
+  --font-heading: "Playfair Display", serif;
+  --font-body: "Source Sans 3", sans-serif;
+}
+
+/* ===== Gradients as CSS custom properties ===== */
+:root {
+  --gradient-hero: linear-gradient(135deg, #fa9b9b, #e88087);
+  --gradient-soft: linear-gradient(180deg, #f7f3d5, #ffdabf);
+  --gradient-dark: linear-gradient(135deg, #635063, #e88087);
+}
+
+/* ===== Base styles ===== */
+body {
+  font-family: var(--font-body);
+  background-color: var(--color-cream);
+  color: var(--color-plum);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  color: var(--color-plum);
+}
+
+/* ===== Smooth scroll ===== */
+html {
+  scroll-behavior: smooth;
+}
+
+/* ===== Selection color ===== */
+::selection {
+  background-color: var(--color-peach);
+  color: var(--color-plum);
+}
+
+/* ===== Focus ring utility ===== */
+*:focus-visible {
+  outline: 2px solid var(--color-coral);
+  outline-offset: 2px;
+}
+
+/* ===== Scrollbar styling ===== */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-cream);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-peach);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-coral);
+}
